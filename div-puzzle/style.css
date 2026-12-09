@@ -1,0 +1,44 @@
+
+@charset "utf-8";
+
+/* 全体の箱 */
+.container {
+  width: 400px;
+}
+
+/* 上の赤い箱 */
+.red {
+  width: 400px;
+  height: 100px;
+  background: #ff0000;
+}
+
+/* 真ん中の緑の箱 */
+.green {
+  width: 150px;
+  height: 250px;
+  background: #00ff1e;
+  float: left;
+}
+
+/* 真ん中の青い箱 */
+.blue {
+  width: 250px;
+  height: 250px;
+  background: #3300ff;
+  float: left;
+}
+
+/* floatを解除するための仕組み */
+.clearfix::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* 下の黄色い箱 */
+.yellow {
+  width: 400px;
+  height: 100px;
+  background: #ffe600;
+}
