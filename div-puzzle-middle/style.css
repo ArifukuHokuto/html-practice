@@ -1,25 +1,20 @@
 
+
 @charset "utf-8";
 
-/* 全体 */
 .container {
   width: 400px;
-  height: 450px;
 }
 
-/* 赤 */
 .red {
   width: 400px;
   height: 100px;
   background: #ff0000;
 }
 
-/* 真ん中 */
 .middle {
-  width: 400px;
 }
 
-/* 緑 */
 .green {
   width: 150px;
   height: 250px;
@@ -27,31 +22,26 @@
   float: left;
 }
 
-/* 右側のまとまり */
 .right {
   width: 250px;
   float: left;
 }
 
-/* 紫と青のまとまり */
 .left-column {
   width: 150px;
   float: left;
 }
 
-/* 紫 */
 .purple {
   height: 50px;
   background: #cc00db;
 }
 
-/* 青 */
 .blue {
   height: 100px;
   background: #0093b7;
 }
 
-/* オレンジ */
 .orange {
   width: 100px;
   height: 150px;
@@ -59,21 +49,18 @@
   float: left;
 }
 
-/* 茶色 */
 .brown {
   width: 250px;
   height: 100px;
   background: #8c2727;
 }
 
-/* 黄色 */
 .yellow {
   width: 400px;
   height: 100px;
   background: #fff700;
 }
 
-/* floatの影響を整理する */
 .clearfix::after {
   content: "";
   display: block;
