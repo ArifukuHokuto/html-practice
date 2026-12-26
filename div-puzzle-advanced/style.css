@@ -1,0 +1,73 @@
+
+@charset "utf-8";
+
+.container {
+  width: 400px;
+}
+
+.red {
+  height: 100px;
+  background: #ff0000;
+  position: relative;
+}
+
+.purple-group {
+  background: #ffffff;
+  padding: 10px;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.purple {
+  width: 40px;
+  height: 40px;
+  background: #a9004b;
+  float: left;
+  margin-right: 10px;
+}
+
+.purple:last-child {
+  margin-right: 0;
+}
+
+.green {
+  width: 150px;
+  height: 250px;
+  background: #00ff51;
+  float: left;
+}
+
+.brown {
+  width: 250px;
+  height: 250px;
+  background: #8c2727;
+  float: left;
+}
+
+.orange-group {
+  padding-top: 40px;
+}
+
+.orange {
+  width: 140px;
+  height: 40px;
+  background: #ff863f;
+  border: 5px solid #ffffff;
+  margin: 0 auto 10px;
+}
+
+.orange:last-child {
+  margin-bottom: 0;
+}
+
+.yellow {
+  height: 100px;
+  background: #ffd000;
+}
+
+.clearfix::after {
+  content: "";
+  display: block;
+  clear: both;
+}
